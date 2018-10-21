@@ -18,3 +18,12 @@ kafka-console-producer.sh \
     --topic temperature \
     --broker-list localhost:9092
 ```
+
+# Delete a topic
+
+```
+kafka-topics.sh \
+    --delete \
+    --zookeeper localhost:2181 \
+    --topic word-count-input
+```
