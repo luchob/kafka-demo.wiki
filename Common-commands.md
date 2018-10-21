@@ -10,3 +10,11 @@ kafka-topics.sh \
     --partitions 3 \
     --topic temperature
 ```
+
+# Produce to a topic
+
+```
+kafka-console-producer.sh \
+    --topic temperature \
+    --broker-list localhost:9092
+```
