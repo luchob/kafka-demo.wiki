@@ -33,3 +33,14 @@ kafka-topics.sh \
     --zookeeper localhost:2181 \
     --topic word-count-input
 ```
+
+# Describe consumer group
+
+Describes the `multiple-kafka-consumer` group (topic, partions, lags, etc)
+
+```
+kafka-consumer-groups.sh \
+      --bootstrap-server localhost:9092 \
+      --describe \
+      --group multiple-kafka-consumer
+```
