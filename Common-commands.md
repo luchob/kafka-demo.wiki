@@ -2,6 +2,8 @@ This page describes some common and useful Kafka tools commands.
 
 # Create a topic
 
+Creates a topic `temperature` with replication factor of 2 and 3 partitions.
+
 ```
 kafka-topics.sh \
     --create \
@@ -12,6 +14,8 @@ kafka-topics.sh \
 ```
 
 # Produce to a topic
+
+Produce to topic `temperature`.
 
 ```
 kafka-console-producer.sh \
