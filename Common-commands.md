@@ -25,6 +25,8 @@ kafka-console-producer.sh \
 
 # Delete a topic
 
+Delete the topic `temperature`.
+
 ```
 kafka-topics.sh \
     --delete \
