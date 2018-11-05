@@ -23,6 +23,17 @@ kafka-console-producer.sh \
     --broker-list localhost:9092
 ```
 
+# Consume from a topic with double values
+
+Consume from topic `temperature-fahrenheit`.
+
+```
+kafka-console-consumer.sh \
+  --bootstrap-server localhost:9092 \
+  --topic temperature-fahrenheit \
+  --value-deserializer org.apache.kafka.common.serialization.DoubleDeserializer
+```
+
 # Delete a topic
 
 Delete the topic `temperature`.
